@@ -1,0 +1,5 @@
+/.formatter.exs
+/deps/
+/_build/
+/.mix/
+.DS_Store
